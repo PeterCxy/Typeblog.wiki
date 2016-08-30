@@ -16,8 +16,15 @@ Prerequisites
 * Npm
 * Git
 
-Basic folder structure
+Basic diretory structure
 ---
 
+```
+/
+- deps - for dependencies of the blog (The main Typeblog program will be installed into this folder also).
+- posts - to store blog posts
+- config.json - configuration of the blog
+- package.json - define the blog as an Npm package for convenient installation and redistribution
+```
 
 TO BE CONTINUED
