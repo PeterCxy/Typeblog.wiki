@@ -3,4 +3,21 @@ Before continuing
 
 Please remember that Typeblog is not a commercial project and that Typeblog is originally created only for me myself maintaining my own blog. There is no warranty if you choose to follow this guide and set up your own blog. CONTINUE AT YOUR OWN RISK!
 
-TO BE CONTINUED...
+Example blog
+---
+
+See <https://github.com/PeterCxy/typeblog.net> for a working example following this guide. Note that you will need to initialize and synchronize the submodules before diving into that example.
+
+Prerequisites
+---
+
+* A Linux VPS or PC (not tested on other platforms)
+* Node.js >= 4.0.0
+* Npm
+* Git
+
+Basic folder structure
+---
+
+
+TO BE CONTINUED
