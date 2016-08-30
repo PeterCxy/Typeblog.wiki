@@ -16,7 +16,7 @@ Prerequisites
 * Npm
 * Git
 
-Basic diretory structure
+Diretory structure
 ---
 
 ```
@@ -26,5 +26,9 @@ Basic diretory structure
 - config.json - configuration of the blog
 - package.json - define the blog as an Npm package for convenient installation and redistribution
 ```
+
+Our blog will be a valid Npm package which we can run `npm install` to quickly set up the working environment for the entire blog. If willing to do so, it is also possible to put that whole blog into a Git repository just like what typeblog.net did.
+
+Now let's start.
 
 TO BE CONTINUED
