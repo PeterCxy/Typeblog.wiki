@@ -31,4 +31,13 @@ Our blog will be a valid Npm package which we can run `npm install` to quickly s
 
 Now let's start.
 
+Initial configuration
+---
+
+We'll first clone the dependencies into the `deps` folder by `git clone`
+
+1. Clone `https://github.com/PeterCxy/Typeblog` into `deps/Typeblog`
+2. Clone `https://github.com/PeterCxy/typeblog-diaspora` into `deps/diaspora`
+
+
 TO BE CONTINUED
