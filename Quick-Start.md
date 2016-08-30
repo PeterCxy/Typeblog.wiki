@@ -6,7 +6,7 @@ Please remember that Typeblog is not a commercial project and that Typeblog is o
 Example blog
 ---
 
-See <https://github.com/PeterCxy/typeblog.net> for a working example following this guide. Note that you will need to initialize and synchronize the submodules before diving into that example.
+See <https://github.com/PeterCxy/typeblog.net> for a working example following this guide and <https://typeblog.net> for a live one. Note that you will need to initialize and synchronize the submodules before diving into that example.
 
 Prerequisites
 ---
