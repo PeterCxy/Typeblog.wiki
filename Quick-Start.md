@@ -120,4 +120,7 @@ Change the title, description, cover (image url), disqus_username and home URL o
 
 The `posts` is a JSON array (separated with commas but no comma allowed for the last element) to store location of all the posts. We are now going to add the first post.
 
+Hello, world
+---
+
 TO BE CONTINUED
